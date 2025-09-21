@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flor Amarilla</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onclick="PlayAudio()">
+
+    <audio id="musica1" autoplay>
+        <source src="kitaea.m4a" type="audio/mpeg">
+        <source src="kitaea.m4a" type="audio">
+    </audio>
+
+    <div class="top-text">
+        Feliz 21 de septiembre te mando esta flor amarilla para recordarte que eres increíble y que te quiero un montón<br>
+        gracias por ser una de las mejores personas que pude conocer y estar conmigo siempre TQM :3.
+    </div>
+
+    <div class="sunflower">
+        <div class="flower_wrapper">
+            <div class="flower_stem"></div>
+            <div class="flower_center"></div>
+            <div class="flower_petal flower_petal-1"></div>
+            <div class="flower_petal flower_petal-2"></div>
+            <div class="flower_petal flower_petal-3"></div>
+            <div class="flower_petal flower_petal-4"></div>
+            <div class="flower_petal flower_petal-5"></div>
+            <div class="flower_petal flower_petal-6"></div>
+            <div class="flower_petal flower_petal-7"></div>
+            <div class="flower_petal flower_petal-8"></div>
+            <div class="flower_petal flower_petal-9"></div>
+            <div class="flower_petal flower_petal-10"></div>
+            <div class="flower_petal flower_petal-11"></div>
+            <div class="flower_petal flower_petal-12"></div>
+            <div class="flower_leaf flower_leaf-1"></div>
+            <div class="flower_leaf flower_leaf-2"></div>
+        </div>
+    </div>
+<div class="light light-1"></div>
+    <div class="light light-2"></div>
+    <div class="light light-3"></div>
+    <div class="light light-4"></div>
+    <div class="light light-5"></div>
+    <div class="light light-6"></div>
+    <div class="light light-7"></div>
+    <div class="light light-8"></div>
+    <div class="light light-9"></div>
+    <div class="light light-10"></div>
+    <div class="light light-11"></div>
+    <div class="light light-12"></div>
+    <div class="light light-2"></div>
+    <div class="light light-3"></div>
+    <div class="light light-4"></div>
+    <div class="light light-5"></div>
+    <div class="light light-6"></div>
+    <div class="light light-7"></div>
+    <div class="light light-8"></div>
+    <div class="light light-9"></div>
+    <div class="light light-10"></div>
+    <div class="light light-11"></div>
+    <div class="light light-12"></div>
+    
+    <p id="text">CON CARIÑO ERVIN</p>
+
+    <div class="bottom-button">
+        <button onclick="showImage()">Click aquí</button>
+    </div>
+
+    <img id="overlay-image" src="hisieflor.jpeg" alt="Flor Amarilla">
+
+<script>
+function PlayAudio(){
+    document.getElementById("musica1").play(); 
+}
+
+function showImage() {
+    document.getElementById('overlay-image').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
